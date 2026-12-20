@@ -121,4 +121,7 @@ jupyter notebook notebooks/02_model_development.ipynb
 
 ## Authors
 
-_Add the names of the group members here._
+- **Aslı Zeynep Akhan** ([@zeynepakhan0](https://github.com/zeynepakhan0)): data exploration
+  and model development notebooks, text preprocessing, training, tuning, evaluation
+  and the saved model (`notebooks/`, `preprocessing.py`, `models/`)
+- [@IrigoyenCodes](https://github.com/IrigoyenCodes)
