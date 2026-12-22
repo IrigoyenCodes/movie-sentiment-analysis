@@ -12,7 +12,7 @@ which words drove the prediction.
   Logistic Regression, with `C` tuned by 3-fold cross-validation (`GridSearchCV`).
 - **App:** Streamlit. It loads the saved pipeline and never retrains it.
 
-**Screen recording:** _add the video link here (YouTube unlisted or Google Drive)_
+**Screen recording:** https://youtu.be/NAXWrhgq51o
 
 ## Results (test set, 25,000 reviews)
 
